@@ -1,0 +1,6 @@
+{
+  "name": "Unique Bakes",
+  "description": "Custom cupcake bouquets & celebration cakes handcrafted in Bolton, Greater Manchester, UK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
